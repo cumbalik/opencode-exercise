@@ -1,0 +1,14 @@
+[project]
+name = "opencode-exercise"
+version = "0.1.0"
+description = "opencode exercise and playground"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "huggingface-hub>=1.24.0",
+    "openai>=2.47.0",
+    "python-dotenv>=1.2.2",
+    "requests>=2.34.2",
+    "fastapi>=0.104.0",
+    "uvicorn[standard]>=0.24.0",
+]
