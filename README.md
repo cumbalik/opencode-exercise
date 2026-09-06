@@ -49,6 +49,7 @@ Nice overview: https://github.com/anomalyco/opencode/blob/dev/packages/web/src/c
 - switch reasoning: `/variants`
 - switch agents (mode) `/agents` -> default options `build` and `plan`
 - select specific skill `skills`
+- pres `Esc` twice to interrupt current generation session
 
 ### Env Var Setting
 ```bash
@@ -82,6 +83,16 @@ There is support for `.claude/skills` and `.agents/skills`
 
 Assuming that the ms-learn mcp server is configured, you can add skills to improve the usage of the mcp server.
 Create `.opencode/skills/microsoft-docs/SKILL.md` and paste to `SKILL.md` the content from [ms-learn skill.md](https://github.com/MicrosoftDocs/mcp/blob/main/skills/microsoft-docs/SKILL.md)
+
+### ShortCuts
+To expand the diff shown in OpenCode permission/approval prompt type `Ctrl+f`, however, this won't propagate in VS Code to OCode process and triggers instead the terminal find functionality. To skip this functionality add in local repo in `.vscode/settings.json`:
+```
+{
+  "terminal.integrated.commandsToSkipShell": [
+    "-workbench.action.terminal.focusFind"
+  ]
+}
+```
 
 ## Concepts
 
