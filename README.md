@@ -64,12 +64,6 @@ Nice overview: https://github.com/anomalyco/opencode/blob/dev/packages/web/src/c
 - select specific skill `skills`
 - pres `Esc` twice to interrupt current generation session
 
-### Env Var Setting
-```bash
-# Set path to your desired auth file.
-OPENCODE_AUTH_PATH
-```
-
 ### MCP
 Some servers like ms-learn, offers parameters to control MCP-behavior, e.g. `https://learn.microsoft.com/api/mcp?maxTokenBudget=2000`
 
