@@ -16,6 +16,8 @@
     "bash": "ask",
     "external_directory": "deny"
   },
+  "model": "{env:OPENCODE_MODEL}",
+  "enabled_providers": ["azure-foundry-tenant1"],
   "provider": {
     "my-hf-endpoint": {
       "npm": "@ai-sdk/openai-compatible",
@@ -26,6 +28,35 @@
       },
       "models": {
         "tgi": { "name": "{env:HF_MODEL}" }
+      }
+    },
+    "azure-foundry-tenant1": {
+      "npm": "@ai-sdk/openai",
+      "name": "Azure Foundry",
+      "options": {
+        "baseURL": "{env:AZURE_OPENAI_BASE_URL}",
+        "apiKey": "{env:AZURE_OPENAI_API_KEY}"
+      },
+      "models": {
+        "gpt-6-luna-coding": {
+          "name": "GPT-6-Luna (Foundry)",
+          "reasoning": true,
+          "variants": {
+            "low":    { "reasoningEffort": "low" },
+            "medium": { "reasoningEffort": "medium" },
+            "high":   { "reasoningEffort": "high" }
+          }
+        },
+        "gpt-6.1-sol": {
+          "name": "GPT-6.1-Sol (Foundry)",
+          "reasoning": true,
+          "variants": {
+            "low":    { "reasoningEffort": "low" },
+            "medium": { "reasoningEffort": "medium" },
+            "high":   { "reasoningEffort": "high" }
+          }
+        }
+
       }
     }
   },

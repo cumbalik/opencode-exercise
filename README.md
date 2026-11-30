@@ -28,6 +28,19 @@ and you run OpenCode there, then later in some other dir. In the other directory
 ~/.local/share/opencode/auth.json
 ```
 
+### opencode.json
+If you later override the conflicting keys in the project file. For a key-set in both files, the project value wins. For example, your project’s "model" replaces a global "model"
+
+To restrict which providers load. This keeps global providers out of the picker:
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "enabled_providers": ["azure-foundry-tenant1", "azure-foundry-tenant2"]
+}
+```
+
+With enabled_providers set, only the listed providers are enabled and all others are ignored. The reverse, disabled_providers, blocks specific ones. If a provider is in both lists, disabled_providers wins.
 
 ## Useful Command and Settings
 ```
